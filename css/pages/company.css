@@ -9,8 +9,7 @@
 .greeting-body p{font-size:14.5px;line-height:2.15;letter-spacing:.05em}
 .anniv-mark{position:absolute;right:-190px;bottom:-16px;color:#e7e7e7;pointer-events:none}
 .anniv-mark p:first-child{font-family:var(--font-en);font-size:24px;letter-spacing:.06em;line-height:1.7;font-weight:500}
-.anniv-mark .mark-50th{margin-top:14px;color:#e7e7e7}
-.anniv-mark .mark-th{opacity:.47}
+.anniv-mark .mark-50th{margin-top:14px;color:#e7e7e7;opacity:.5}
 
 /* スレート地＋白パネル */
 .slate-sec{background:var(--slate);position:relative}
