@@ -24,8 +24,9 @@
 .pc-hours{font-size:13.5px;font-weight:500;white-space:nowrap}
 .pc-address,.pc-fax{font-size:12.5px;color:#9a9a9a;letter-spacing:.04em}
 @media (max-width:860px){
-  .page-hero .hero-block{width:47%;border-bottom-right-radius:120px}
-  .page-hero .hero-photo{margin-bottom:104px}
+  .page-hero .hero-block{width:47%;border-bottom-right-radius:min(150px,38vw)}
+  .page-hero .hero-photo{width:51%;margin-bottom:52px}
+  .page-hero .hero-peek{width:23%}
   .page-hero .hero-title{right:19.5%}
   .privacy-sec{padding-bottom:76px}
   .privacy-intro{text-align:left;padding:0 24px}

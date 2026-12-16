@@ -64,9 +64,8 @@
 .bottom-gap{height:108px;background:#fff}
 
 @media (max-width:860px){
-  .page-hero .hero-photo{height:296px;margin-bottom:80px;content:url("../../assets/final/store-hero-sp.jpg")}
+  .page-hero .hero-photo{content:url("../../assets/final/store-hero-sp.jpg")}
   .page-hero .hero-peek{content:url("../../assets/final/store-hero-peek-sp.jpg")}
-  .page-hero .hero-peek{height:296px}
   .page-hero .hero-title{font-size:21px}
   .sp-br{display:block}
   .lead{margin-top:34px}

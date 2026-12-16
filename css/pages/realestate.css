@@ -42,8 +42,6 @@
 .bottom-gap{height:96px;background:#fff}
 
 @media (max-width:860px){
-  .page-hero .hero-photo{height:296px;margin-bottom:80px}
-  .page-hero .hero-peek{height:296px}
   .page-hero .hero-title{font-size:21px}
   .panels{grid-template-columns:1fr;gap:44px;margin-top:52px;width:auto;position:relative;z-index:5}
   .panel-body{padding:28px 24px 38px}
