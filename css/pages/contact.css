@@ -1,0 +1,47 @@
+/* お問い合わせ */
+.page-hero .hero-photo{object-position:center 42%}
+.page-hero .peek-sp{display:none}
+.contact-sec{padding:6px 0 104px}
+.contact-lead{text-align:center;font-size:27px;font-weight:700;letter-spacing:.14em;line-height:1.5}
+.contact-form{width:960px;max-width:calc(100% - 48px);margin:54px auto 0;background:var(--bg);border-radius:38px;padding:74px 84px 66px}
+.form-row{display:grid;grid-template-columns:232px 1fr;align-items:center;column-gap:24px;margin-bottom:34px}
+.form-label{font-size:15px;font-weight:700;letter-spacing:.08em;display:flex;align-items:center;gap:12px;white-space:nowrap}
+.badge{background:#f5a83d;color:#fff;font-size:11px;font-weight:700;letter-spacing:.08em;line-height:1;padding:5px 11px;border-radius:999px}
+.badge-sp{display:none}
+.form-field input[type="text"],.form-field input[type="email"],.form-field input[type="tel"]{width:100%;height:54px;border:none;border-radius:999px;background:#fff;padding:0 28px;font:inherit;font-size:15px;color:var(--ink);outline:none;transition:box-shadow .2s}
+.form-field textarea{width:100%;height:216px;border:none;border-radius:28px;background:#fff;padding:24px 28px;font:inherit;font-size:15px;line-height:1.9;color:var(--ink);outline:none;resize:vertical;transition:box-shadow .2s}
+.form-field input:focus,.form-field textarea:focus{box-shadow:0 0 0 2px var(--gray)}
+.form-field .is-error{box-shadow:0 0 0 2px var(--pink)!important}
+.radio-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px 18px;border-radius:28px}
+.radio-grid.is-error{box-shadow:0 0 0 2px var(--pink)}
+.radio-pill{display:flex;align-items:center;gap:12px;background:#fff;border-radius:999px;height:54px;padding:0 20px;font-size:14px;white-space:nowrap;cursor:pointer;transition:box-shadow .2s}
+.radio-pill:hover{box-shadow:0 4px 14px rgba(0,0,0,.07)}
+.radio-pill input{appearance:none;-webkit-appearance:none;width:20px;height:20px;flex-shrink:0;border:1.5px solid #9a9a9a;border-radius:50%;cursor:pointer;position:relative;margin:0}
+.radio-pill input:checked{border-color:#8a8a8a}
+.radio-pill input:checked::after{content:"";position:absolute;inset:4px;border-radius:50%;background:#9a9a9a}
+.form-error{color:var(--pink);font-size:12.5px;font-weight:700;margin-top:8px;padding-left:14px}
+.form-submit{text-align:center;margin-top:6px}
+.btn-confirm{display:inline-flex;align-items:center;gap:26px;background:var(--gray);color:#fff;font-size:17px;font-weight:700;letter-spacing:.34em;padding:16px 42px 16px 56px;border-radius:999px;transition:opacity .2s}
+.btn-confirm:hover{opacity:.85}
+.btn-confirm .arr{font-family:var(--font-en);letter-spacing:0;font-weight:400}
+.form-dummy{margin-top:16px;font-size:12.5px;color:var(--sub)}
+.tenant-link{text-align:center;margin-top:72px}
+.tenant-link .btn-pill{background:var(--slate);font-size:14.5px;padding:15px 36px}
+@media (max-width:860px){
+  .page-hero .peek-pc{display:none}
+  .page-hero .peek-sp{display:block;object-position:80% center}
+  .page-hero .hero-photo{object-position:44% 42%}
+  .contact-sec{padding:2px 0 76px}
+  .contact-lead{font-size:21px}
+  .contact-form{max-width:calc(100% - 40px);margin-top:38px;border-radius:32px;padding:38px 22px 42px}
+  .form-row{display:block;margin-bottom:26px}
+  .form-label{font-size:14.5px;margin-bottom:10px}
+  .badge-sp{display:inline-block}
+  .form-field input[type="text"],.form-field input[type="email"],.form-field input[type="tel"]{height:52px;padding:0 22px}
+  .radio-grid{gap:10px}
+  .radio-pill{height:50px;padding:0 14px;font-size:12.5px;gap:8px;white-space:nowrap}
+  .radio-pill.wide{grid-column:1/-1}
+  .radio-pill input{width:18px;height:18px}
+  .form-field textarea{height:190px;border-radius:24px;padding:20px 22px}
+  .tenant-link{margin-top:52px}
+}

@@ -1,0 +1,129 @@
+/* 企業情報（最終カンプ 2026-12-16 / 1215版） */
+.sec-title .tmark{color:var(--slate)}
+
+/* 挨拶 */
+.greeting{padding:96px 0 110px;overflow:hidden}
+.greeting-inner{width:760px;max-width:calc(100% - 48px);margin:0 auto;position:relative}
+.greeting h2{font-size:27px;font-weight:500;letter-spacing:.14em;line-height:1.85}
+.greeting-body{margin-top:48px;display:flex;flex-direction:column;gap:34px}
+.greeting-body p{font-size:14.5px;line-height:2.15;letter-spacing:.05em}
+.anniv-mark{position:absolute;right:-190px;bottom:-16px;color:#e7e7e7;pointer-events:none}
+.anniv-mark p:first-child{font-family:var(--font-en);font-size:24px;letter-spacing:.06em;line-height:1.7;font-weight:500}
+.anniv-mark .mark-50th{margin-top:14px;color:#e7e7e7}
+.anniv-mark .mark-th{opacity:.47}
+
+/* スレート地＋白パネル */
+.slate-sec{background:var(--slate);position:relative}
+.white-panel{background:#fff;margin:0 7.6%;padding:88px 0 96px;position:relative}
+.white-panel::before{content:"";position:absolute;top:0;left:0;right:0;height:28px;background:linear-gradient(to bottom,rgba(0,0,0,.11),rgba(0,0,0,0));clip-path:polygon(0 0,calc(50% - 25px) 0,50% 22px,calc(50% + 25px) 0,100% 0,100% 100%,0 100%);z-index:2}
+
+/* HISTORY */
+.history-en{text-align:center;font-family:var(--font-en);font-size:12px;letter-spacing:.3em;color:#333}
+.hist-head{display:grid;grid-template-columns:1fr 92px 1fr;align-items:center;margin:30px auto 0;width:580px;max-width:100%}
+.hist-pill{justify-self:center;color:#fff;font-weight:700;font-size:13px;letter-spacing:.14em;padding:5px 30px;border-radius:999px;white-space:nowrap}
+.hist-pill.light{background:#a7b0b8;grid-column:1}
+.hist-pill.dark{background:var(--slate);grid-column:3}
+.hist-list{margin-top:26px;position:relative}
+.hist-list::before{content:"";position:absolute;left:50%;top:14px;bottom:44px;width:1px;background:#9aa3ab}
+.hist-row{display:grid;grid-template-columns:1fr 92px 1fr;align-items:center;min-height:47px;position:relative}
+.hist-left{text-align:right;padding-right:26px;color:#8a8a8a;font-size:13px;line-height:1.65;letter-spacing:.03em}
+.hist-right{padding-left:26px;font-size:13.5px;font-weight:500;letter-spacing:.03em;line-height:1.65}
+.hist-year{text-align:center;position:relative;z-index:1}
+.hist-year span{display:inline-block;background:#fff;border:1.4px solid #8d979f;border-radius:999px;font-family:var(--font-en);font-size:13px;padding:1px 18px;line-height:1.7}
+.hist-tail{height:56px;position:relative}
+.hist-tail::after{content:"";position:absolute;left:50%;top:0;height:52px;border-left:1.6px dotted #9aa3ab}
+
+/* 写真帯 */
+.band{margin-top:64px;width:100vw;margin-left:calc(50% - 50vw)}
+.band-row .mq-set{gap:30px;padding-right:30px}
+.band .row1{--mq-dur:70s}
+.band .row2{--mq-dur:95s}
+.band-row img{object-fit:cover;flex-shrink:0}
+.band .row1{padding-left:34px}
+.band .row1 img{width:30.5vw;height:18.8vw;border-radius:36px}
+.band .row2{margin-top:30px}
+.band .row2 img{width:21.5vw;height:13vw;border-radius:30px}
+.band .row2 img:first-child{width:20.5vw}
+
+/* 企業概要 */
+.profile{width:620px;max-width:calc(100% - 48px);margin:104px auto 0}
+.profile .sec-title{margin-top:10px;letter-spacing:.22em}
+.profile-table{margin-top:38px}
+.profile-table>div{display:grid;grid-template-columns:150px 1fr;border-top:1px solid #c9c9c9;padding:15px 0;align-items:center}
+.profile-table>div:last-child{border-bottom:1px solid #c9c9c9}
+.profile-table dt{text-align:center;font-size:13.5px;letter-spacing:.14em;font-weight:500}
+.profile-table dd{font-size:13.5px;line-height:2;letter-spacing:.02em}
+
+/* 売上高 */
+.sales{width:620px;max-width:calc(100% - 48px);margin:88px auto 0}
+.sales h2{text-align:center;font-size:23px;letter-spacing:.22em}
+.donut-wrap{position:relative;width:262px;height:262px;margin:52px auto 0}
+.donut{width:100%;height:100%;display:block}
+.donut-center{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px}
+.donut-center small{font-size:13px;font-weight:700;letter-spacing:.12em}
+.donut-center strong{font-size:21px;letter-spacing:.04em;line-height:1.3}
+.donut-center strong .count-up{font-family:var(--font-en);font-size:40px;font-weight:500;margin-right:4px}
+.donut-center>span{font-size:12.5px;color:#888;letter-spacing:.06em}
+.sp-br{display:none}
+.sales-bars{margin-top:64px;display:flex;flex-direction:column;gap:30px;padding:0 34px}
+.sales-row{display:grid;grid-template-columns:1fr auto;row-gap:8px;align-items:center}
+.sales-row p{font-size:14px;font-weight:700;letter-spacing:.05em;display:flex;align-items:center;gap:10px}
+.sales-row .dot{width:7px;height:7px;border-radius:50%;flex-shrink:0}
+.dot.blue,.bar i.blue{background:var(--blue)}
+.dot.green,.bar i.green{background:var(--green)}
+.dot.orange,.bar i.orange{background:var(--orange)}
+.sales-row strong{font-size:15px;letter-spacing:.03em}
+.sales-row .bar{grid-column:1/3;height:9px;border:1px solid #ddd;border-radius:999px;overflow:hidden;margin-left:17px}
+.sales-row .bar i{display:block;height:100%;border-radius:999px}
+.bars .bar i{width:0;transition:width 1.2s cubic-bezier(.22,.8,.3,1)}
+.bars.on .bar i{width:var(--w)}
+
+/* 事業所 */
+.office-sec{padding:92px 0 110px}
+.office-sec .sec-title{margin-top:10px;letter-spacing:.22em}
+.office-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin-top:48px}
+.office-card{background:#efefef;border-radius:18px;overflow:hidden}
+.office-card img{width:100%;height:216px;object-fit:cover}
+.office-body{padding:26px 28px 34px}
+.office-body h3{font-size:19px;letter-spacing:.1em}
+.office-body p{margin-top:14px;font-size:13.5px;line-height:2;letter-spacing:.02em}
+.map-btn{display:inline-flex;align-items:center;gap:20px;background:var(--slate);color:#fff;font-family:var(--font-en);font-size:13px;letter-spacing:.18em;font-weight:500;padding:8px 26px;border-radius:999px;margin-top:20px;transition:opacity .2s}
+.map-btn:hover{opacity:.85}
+
+@media (max-width:860px){
+  .greeting{padding:66px 0 84px}
+  .greeting-inner{max-width:calc(100% - 36px)}
+  .greeting h2{font-size:20px;text-align:center;line-height:2}
+  .greeting-body{margin-top:40px;gap:30px}
+  .greeting-body p{font-size:11.5px;text-align:center;line-height:2.2;letter-spacing:0}
+  .sp-br{display:block}
+  .anniv-mark{position:static;text-align:center;margin-top:52px}
+  .anniv-mark p:first-child{display:inline-block;text-align:left;font-size:15px;letter-spacing:.14em;line-height:1.65}
+  .anniv-mark .mark-50th{width:190px;height:86px;margin:10px auto 0}
+  .white-panel{margin:0 14px;padding:66px 0 76px}
+  .white-panel::before{height:20px;clip-path:polygon(0 0,calc(50% - 16px) 0,50% 15px,calc(50% + 16px) 0,100% 0,100% 100%,0 100%)}
+  .hist-head{grid-template-columns:1fr 74px 1fr}
+  .hist-pill{font-size:11.5px;padding:5px 16px}
+  .hist-row{grid-template-columns:1fr 74px 1fr;min-height:52px}
+  .hist-left{padding-right:10px;font-size:10.5px}
+  .hist-right{padding-left:10px;font-size:11px;letter-spacing:0}
+  .hist-year span{font-size:12px;padding:1px 13px}
+  .band{margin-top:52px}
+  .band-row .mq-set{gap:16px;padding-right:16px}
+  .band .row1{padding-left:14px}
+  .band .row1 img{width:238px;height:162px;border-radius:26px}
+  .band .row2{margin-top:16px}
+  .band .row2 img{width:196px;height:124px;border-radius:22px}
+  .band .row2 img:first-child{width:180px}
+  .profile{margin-top:76px;max-width:calc(100% - 36px)}
+  .profile-table>div{grid-template-columns:92px 1fr;padding:14px 0}
+  .profile-table dt{font-size:12px;letter-spacing:.06em}
+  .profile-table dd{font-size:12px;line-height:1.95}
+  .sales{margin-top:70px;max-width:calc(100% - 36px)}
+  .donut-wrap{width:232px;height:232px;margin-top:42px}
+  .sales-bars{padding:0 6px;margin-top:52px;gap:26px}
+  .office-sec{padding:70px 0 84px}
+  .office-cards{grid-template-columns:1fr;gap:26px;margin-top:38px}
+  .office-card img{height:238px}
+  .office-body{padding:24px 24px 30px}
+}

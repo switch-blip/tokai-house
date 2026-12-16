@@ -1,0 +1,53 @@
+/* 入居者さま用お問い合わせ */
+.page-hero{background:var(--bg)}
+.page-hero .hero-sp,.page-hero .peek-sp{display:none}
+.page-hero .hero-photo{margin-bottom:64px;object-position:center 68%}
+.page-hero .hero-en::after{width:22px}
+.tenant-head{background:var(--bg);text-align:center;padding:4px 20px 46px;position:relative}
+.tenant-sub{font-size:13px;font-weight:700;letter-spacing:.2em}
+.tenant-title{font-size:26px;font-weight:700;letter-spacing:.14em;line-height:1.6;margin:10px 0 8px}
+.tenant-note{font-size:13.5px;font-weight:500;letter-spacing:.06em}
+.tenant-note a{color:var(--slate);text-decoration:underline;text-underline-offset:4px}
+.tenant-head::before{content:"";position:absolute;left:0;right:0;bottom:-26px;height:26px;background:linear-gradient(rgba(0,0,0,.13),rgba(0,0,0,0));z-index:1}
+.tenant-head::after{content:"";position:absolute;left:50%;bottom:-19px;transform:translateX(-50%);width:46px;height:20px;background:var(--bg);clip-path:polygon(0 0,100% 0,50% 100%);z-index:2}
+.tenant-form-sec{background:var(--bg);padding:92px 0 96px}
+.gform-box{width:884px;max-width:calc(100% - 48px);height:800px;margin:0 auto;background:#fff;position:relative}
+.gform-box p{position:absolute;top:46%;left:0;right:0;text-align:center;font-size:23px;font-weight:500;letter-spacing:.16em}
+.gform-scroll{position:absolute;top:26px;right:12px;bottom:26px;width:6px;border-radius:3px;background:#ececec}
+.gform-scroll i{display:block;width:6px;height:30px;border-radius:3px;background:var(--slate)}
+.flow-sec{padding:84px 0 110px}
+.flow-inner{width:884px}
+.flow-sec .sec-title{margin-top:12px;letter-spacing:.12em}
+.flow-lead{margin:20px 0 42px;font-size:14.5px;line-height:2}
+.step-card{background:var(--bg);border-radius:8px;padding:34px 40px 36px}
+.step-card h3{display:flex;align-items:center;flex-wrap:wrap;gap:16px;margin-bottom:22px}
+.step-badge{background:var(--slate);color:#fff;font-family:var(--font-en);font-size:12.5px;font-weight:500;letter-spacing:.08em;line-height:1;padding:8px 16px;border-radius:999px;white-space:nowrap}
+.step-title{font-size:19px;font-weight:700;letter-spacing:.1em;color:var(--slate);line-height:1.5}
+.step-note{font-size:13px;font-weight:500;letter-spacing:.04em;color:var(--slate)}
+.step-card p{font-size:14px;line-height:2.05}
+.step-card p+p{margin-top:14px}
+.step-link .dot{color:var(--slate);font-weight:700}
+.step-link a{color:var(--slate);text-decoration:underline;text-underline-offset:4px}
+.step-arrow{text-align:center;color:var(--slate);font-size:20px;line-height:1;padding:18px 0}
+@media (max-width:860px){
+  .page-hero .hero-pc,.page-hero .peek-pc{display:none}
+  .page-hero .hero-sp{display:block;object-position:58% center}
+  .page-hero .peek-sp{display:block;object-position:80% center}
+  .page-hero .hero-photo{margin-bottom:52px}
+  .page-hero .hero-en{font-size:10px;letter-spacing:.14em;gap:10px}
+  .page-hero .hero-en::after{width:18px}
+  .tenant-title{font-size:23px}
+  .tenant-title .sp-br{display:block}
+  .tenant-note{font-size:13px}
+  .tenant-form-sec{padding:76px 0 72px}
+  .gform-box{max-width:calc(100% - 40px);height:500px}
+  .gform-box p{font-size:20px}
+  .flow-sec{padding:64px 0 84px}
+  .flow-lead{font-size:14px;margin-bottom:34px}
+  .step-card{padding:28px 24px 30px}
+  .step-card h3{gap:12px;margin-bottom:18px}
+  .step-title{font-size:17px}
+  .step-note{flex-basis:100%;font-size:11.5px;letter-spacing:0;white-space:nowrap}
+  .step-card p{font-size:13.5px}
+  .step-arrow{padding:14px 0}
+}

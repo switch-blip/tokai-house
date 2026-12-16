@@ -1,0 +1,116 @@
+/* 建築事業ページ（最終カンプ 2026-12-16 準拠） */
+.arch{--case-bg:#93c5e8;--panel-bg:#e3f0f9;overflow:hidden}
+.arch .hero-photo{object-position:22% 42%}
+.arch .hero-peek{object-position:94% 42%}
+.sp-only{display:none}
+
+/* タイトルマーク（青丸＋白のT） */
+.arch .tmark{position:relative;background:var(--blue);border-radius:50%;overflow:hidden}
+.arch .tmark::before{content:"";position:absolute;left:0;right:0;top:50%;height:2px;margin-top:-1px;background:#fff}
+.arch .tmark::after{content:"";position:absolute;left:50%;top:50%;bottom:0;width:2px;margin-left:-1px;background:#fff}
+
+/* アンカーピル */
+.anchors{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:74px}
+.anchors a{display:flex;align-items:center;justify-content:space-between;gap:10px;background:#eef0f2;border-radius:7px;padding:0 18px 0 26px;height:62px;color:var(--blue);font-weight:700;font-size:15.5px;letter-spacing:.06em;white-space:nowrap;transition:background .25s,transform .25s}
+.anchors a:hover{background:#e2f2fa;transform:translateY(-2px)}
+.anchors .chev{flex-shrink:0;width:27px;height:27px;border-radius:50%;background:var(--blue);color:#fff;display:flex;align-items:center;justify-content:center}
+.anchors .chev svg{width:15px;height:15px}
+
+/* 写真と文の左右セクション（写真は画面端まで） */
+.split{display:grid;align-items:center;margin-top:100px}
+.split-r{grid-template-columns:53% 47%}
+.split-l{grid-template-columns:47% 53%}
+.split-photo{width:100%;height:380px;object-fit:cover}
+.split-r .split-photo{border-radius:56px 0 0 56px}
+.split-l .split-photo{border-radius:0 56px 56px 0}
+.split-r .split-text{padding-left:max(24px,calc((100vw - 1080px)/2 + 35px));padding-right:44px}
+.split-l .split-text{padding-left:80px;padding-right:max(24px,calc((100vw - 1080px)/2))}
+.split-text .sec-en{margin-bottom:14px}
+.split-text .sec-title{margin-bottom:20px}
+.split-body{font-size:15px;line-height:2.15;max-width:500px}
+.split-l .split-body{max-width:465px}
+
+/* HOUSING / REFORM 2カラム */
+.two-col{display:grid;grid-template-columns:1fr 1fr;gap:70px;margin-top:66px;padding:0 20px}
+.two-col .sec-en{margin-bottom:12px}
+.col-title{font-size:22px;font-weight:700;letter-spacing:.08em;line-height:1.55;margin-bottom:16px}
+.col-body{font-size:15px;line-height:2.1}
+.badges{display:flex;align-items:center;gap:34px;margin-top:26px}
+.badge-techno{width:200px;height:auto}
+.badge-good{width:112px;height:auto}
+
+/* リフォームの一例 */
+.reform{background:var(--panel-bg);border-radius:24px;margin-top:108px;padding:52px 36px 54px}
+.reform-title{text-align:center;color:var(--blue);font-size:20px;font-weight:700;letter-spacing:.22em;margin-bottom:38px}
+.reform-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:32px}
+.reform-card img{width:100%;aspect-ratio:228/174;object-fit:cover;border-radius:8px}
+.reform-card h4{font-size:18.5px;font-weight:700;letter-spacing:.06em;margin:20px 0 10px}
+.reform-card p{font-size:12.8px;line-height:1.95}
+
+/* WORKS */
+.works{margin-top:64px;text-align:center}
+.works-label{font-family:var(--font-en);font-size:13px;font-weight:500;letter-spacing:.24em;color:var(--slate);margin-bottom:20px}
+.works-list{font-size:14.5px;line-height:2.25;letter-spacing:.02em}
+
+/* CASE STUDY帯 */
+.case{background:var(--case-bg);margin-top:44px;padding:42px 0 44px}
+.case-label{text-align:center;color:#fff;font-family:var(--font-en);font-size:13.5px;font-weight:500;letter-spacing:.26em;margin-bottom:34px}
+.case-row{padding-left:max(24px,calc((100vw - 1080px)/2 - 13px));--mq-dur:85s}
+.case-row .mq-set{gap:32px;padding-right:32px}
+.case-row img{flex:0 0 auto;width:302px;height:190px;object-fit:cover;border-radius:9px}
+#apartment{margin-top:100px}
+.case + .split{margin-top:100px}
+.case-last{margin-bottom:150px}
+
+/* ---------- SP（SPカンプ準拠） ---------- */
+@media (max-width:860px){
+  .pc-only{display:none}
+  .sp-only{display:inline}
+  .pc-br{display:none}
+
+  .anchors{grid-template-columns:1fr 1fr;gap:12px;margin-top:52px}
+  .anchors a{height:50px;padding:0 12px 0 16px;font-size:13px;letter-spacing:.03em;border-radius:6px}
+  .anchors .chev{width:23px;height:23px}
+  .anchors .chev svg{width:13px;height:13px}
+
+  .split{display:flex;flex-direction:column;align-items:stretch;margin-top:58px}
+  .split-text{display:contents}
+  .split-text .sec-en{order:1}
+  .split-text .sec-title{order:2}
+  .split-photo{order:3}
+  .split-body{order:4}
+  .split-text .sec-en,.split-text .sec-title,.split-body{padding-left:20px;padding-right:20px}
+  .split-text .sec-en{margin-bottom:10px}
+  .split-text .sec-title{margin-bottom:0}
+  .split-photo{height:auto;aspect-ratio:355/228;margin-top:24px}
+  .split-r .split-photo{width:calc(100% - 35px);margin-left:35px;border-radius:34px 0 0 34px}
+  .split-l .split-photo{width:calc(100% - 35px);border-radius:0 34px 34px 0}
+  .split-body{margin-top:24px;font-size:14.5px;line-height:2.05;max-width:none}
+
+  .two-col{display:block;margin-top:52px;padding:0 20px}
+  .two-col .col + .col{margin-top:48px}
+  .col-title{font-size:17.5px;letter-spacing:.03em;margin-bottom:12px}
+  .col-body{font-size:14.5px;line-height:2.05}
+  .badges{gap:26px;margin-top:22px}
+  .badge-techno{width:190px}
+  .badge-good{width:92px}
+
+  .reform{margin-top:46px;padding:34px 16px 36px;border-radius:18px}
+  .reform-title{font-size:17px;margin-bottom:26px}
+  .reform-grid{grid-template-columns:1fr 1fr;gap:30px 14px}
+  .reform-card h4{font-size:14.5px;letter-spacing:0;white-space:nowrap;margin:14px 0 8px}
+  .reform-card p{font-size:12px;line-height:1.85}
+
+  .works{margin-top:40px}
+  .works-label{margin-bottom:14px}
+  .works-list{font-size:12.5px;line-height:2.15}
+
+  .case{margin-top:38px;padding:30px 0 34px}
+  .case-label{font-size:12.5px;margin-bottom:24px}
+  .case-row{padding-left:16px}
+  .case-row .mq-set{gap:16px;padding-right:16px}
+  .case-row img{width:216px;height:136px;border-radius:8px}
+  #apartment{margin-top:62px}
+  .case + .split{margin-top:62px}
+  .case-last{margin-bottom:72px}
+}

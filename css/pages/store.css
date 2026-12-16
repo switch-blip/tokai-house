@@ -1,0 +1,103 @@
+/* 店舗開発事業 */
+.lead{position:relative;z-index:5;text-align:center;margin-top:40px;padding:0 20px}
+.sp-br{display:none}
+.lead-main{font-size:19px;font-weight:700;letter-spacing:.05em;line-height:2}
+.lead-sub{font-size:14.5px;font-weight:700;letter-spacing:.05em;margin-top:14px}
+
+.works{margin-top:78px}
+.works-en{text-align:center;font-family:var(--font-en);font-size:14px;font-weight:500;letter-spacing:.28em;color:var(--slate)}
+.works-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:34px 32px;margin-top:44px}
+.work-card{border-radius:18px;overflow:hidden;background:#ece8e1;display:flex;flex-direction:column}
+.work-card img{width:100%;height:196px;object-fit:cover;transition:transform .6s cubic-bezier(.22,.8,.3,1)}
+.work-card:hover img{transform:scale(1.04)}
+.work-card img.pos-sb{width:155%;max-width:none;margin-left:-18%}
+.work-card img.pos-fm{width:138%;max-width:none;margin-left:-34%}
+.work-body{padding:22px 26px 30px;flex:1}
+.work-body h3{font-size:16px;font-weight:700;letter-spacing:.14em;line-height:1.5}
+.work-body p{font-size:12.5px;color:#8a7a68;line-height:2;margin-top:10px;letter-spacing:.03em}
+.pill-wrap{text-align:center;margin-top:58px}
+.pill-brown{background:var(--brown)}
+
+.merits{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:repeat(7,auto);column-gap:32px;margin-top:92px}
+.merit{display:grid;grid-template-rows:subgrid;grid-row:span 7}
+.merit-head{color:#fff;text-align:center;font-size:17px;font-weight:700;letter-spacing:.1em;padding:19px 10px;border-radius:18px 18px 0 0;line-height:1.5}
+.merit-owner .merit-head,.merit-owner .merit-foot{background:var(--rose)}
+.merit-tenant .merit-head,.merit-tenant .merit-foot{background:var(--slate)}
+.worry{margin-top:14px;padding:26px 32px 30px}
+.merit-owner .worry{background:#f1f0f0}
+.merit-tenant .worry{background:#e9e9e9}
+.worry-head{font-size:13.5px;font-weight:500;line-height:1.7;display:flex;align-items:center;gap:14px}
+.worry-head+.worry-head{margin-top:8px}
+.worry-tag{color:#fff;font-size:11px;font-weight:700;padding:2px 9px;border-radius:4px;letter-spacing:.05em;flex-shrink:0;line-height:1.6}
+.merit-owner .worry-tag{background:#a3a3a3}
+.merit-tenant .worry-tag{background:var(--slate)}
+.worry-line{position:relative;border-top:1px solid #b9b9b9;margin:18px 0 20px}
+.worry-line::after{content:"";position:absolute;left:50%;top:0;transform:translateX(-50%);border:6px solid transparent;border-top:8px solid #a8a8a8;border-bottom:none}
+.worry-body{font-size:13.5px;font-weight:700;line-height:2.05;letter-spacing:.02em}
+.merit-foot{height:62px;border-radius:0 0 18px 18px;margin-top:14px}
+.chev{text-align:center;font-family:var(--font-en);font-size:19px;line-height:1.15;margin-top:20px}
+.merit-owner .chev,.merit-owner .contract{color:var(--rose)}
+.merit-tenant .chev,.merit-tenant .contract{color:var(--slate)}
+.contract{text-align:center;font-size:17px;font-weight:700;letter-spacing:.08em;margin-top:16px}
+
+.system{background:#ece8e1;margin-top:96px;padding:66px 0 96px}
+.system .sec-title{margin-top:10px}
+.diagram{width:560px;max-width:100%;margin:56px auto 0}
+.flow-bar{color:#fff;text-align:center;font-size:15px;font-weight:700;letter-spacing:.12em;padding:15px 10px;border-radius:15px;line-height:1.5}
+.bar-owner{background:var(--rose)}
+.bar-house{background:#a3a3a3}
+.bar-tenant{background:var(--slate)}
+.flow-row{position:relative;height:122px}
+.dot-line{position:absolute;left:82px;top:0;height:100%;border-left:3px dotted #b5aca0}
+.contract-box{position:absolute;left:4px;top:50%;transform:translateY(-50%);width:158px;background:#fff;text-align:center;font-size:12px;font-weight:500;line-height:1.8;padding:14px 6px}
+.box-rose{border:1px solid var(--rose)}
+.box-slate{border:1px solid var(--slate)}
+.arrow{position:absolute;top:10px;height:calc(100% - 20px);width:1.6px}
+.arrow::after{content:"";position:absolute;left:50%;width:9px;height:9px}
+.arrow-down{left:272px;background:var(--rose)}
+.arrow-down::after{bottom:0;transform:translateX(-50%) rotate(45deg);border-right:1.6px solid var(--rose);border-bottom:1.6px solid var(--rose)}
+.arrow-up{left:448px;background:var(--slate)}
+.arrow-up::after{top:0;transform:translateX(-50%) rotate(45deg);border-left:1.6px solid var(--slate);border-top:1.6px solid var(--slate)}
+.flow-label{position:absolute;top:50%;transform:translateY(-50%);font-size:12px;font-weight:500;white-space:nowrap}
+.label-down{left:288px}
+.label-up{left:464px}
+.bottom-gap{height:108px;background:#fff}
+
+@media (max-width:860px){
+  .page-hero .hero-photo{height:296px;margin-bottom:80px;content:url("../../assets/final/store-hero-sp.jpg")}
+  .page-hero .hero-peek{content:url("../../assets/final/store-hero-peek-sp.jpg")}
+  .page-hero .hero-peek{height:296px}
+  .page-hero .hero-title{font-size:21px}
+  .sp-br{display:block}
+  .lead{margin-top:34px}
+  .lead-main{font-size:16.5px;letter-spacing:0;line-height:2.05;max-width:340px;margin:0 auto}
+  .lead-sub{font-size:13px;letter-spacing:0;line-height:1.9;margin-top:12px;white-space:nowrap}
+  .works{margin-top:56px}
+  .works-grid{grid-template-columns:1fr 1fr;gap:22px 14px;margin-top:32px}
+  .work-card{border-radius:14px}
+  .work-card:nth-child(1){order:1}.work-card:nth-child(4){order:2}
+  .work-card:nth-child(2){order:3}.work-card:nth-child(5){order:4}
+  .work-card:nth-child(3){order:5}.work-card:nth-child(6){order:6}
+  .work-card img{height:104px}
+  .work-body{padding:16px 14px 22px}
+  .work-body h3{font-size:13.5px;letter-spacing:.08em}
+  .work-body p{font-size:11px;line-height:1.95;margin-top:8px}
+  .work-body p br{display:none}
+  .pill-wrap{margin-top:44px}
+  .merits{grid-template-columns:1fr;grid-template-rows:none;gap:64px;margin-top:72px}
+  .merit{display:block}
+  .merit-head{font-size:15.5px;padding:17px 8px}
+  .worry{padding:24px 22px 28px}
+  .contract{font-size:16px}
+  .worry-head{font-size:12.5px;gap:10px}
+  .system{margin-top:80px;padding:52px 0 76px}
+  .diagram{margin-top:44px}
+  .flow-row{height:118px}
+  .dot-line{left:19%}
+  .contract-box{left:0;width:40%;font-size:11px;padding:12px 4px}
+  .arrow-down{left:52%}
+  .label-down{left:calc(52% + 12px);white-space:normal;width:64px;line-height:1.7}
+  .arrow-up{left:80%}
+  .label-up{left:calc(80% + 10px);white-space:nowrap;font-size:10.5px}
+  .bottom-gap{height:84px}
+}

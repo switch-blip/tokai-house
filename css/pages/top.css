@@ -1,0 +1,150 @@
+/* TOPページ固有スタイル（最終カンプ 2026-12-16 準拠） */
+.sp-only{display:none}
+
+/* ---------- グレー背景（FV〜写真帯） ---------- */
+.top-gray{background:var(--bg);padding-bottom:84px;overflow:hidden}
+
+/* FV-MOTION:START（共通CSSのFV-MOTIONブロックと対。外す場合はこの範囲も削除） */
+.fv-viewport{height:62.2vw;max-height:920px}
+.fv-track{height:100%}
+.fv-set{width:179vw;height:100%}
+.fv-set img{position:absolute;object-fit:cover}
+.fv-main{left:0;top:1.8%;width:60.8vw;height:55.8%;border-radius:90px 8px 8px 8px}
+.fv-building{left:0;top:65.7%;width:60.8vw;height:32.5%;border-radius:8px 8px 8px 90px}
+.fv-sky{left:67vw;top:1.8%;width:105vw;height:96.4%;border-radius:8px 72px 72px 8px}
+.fv-en{position:absolute;z-index:5;right:15%;top:40%;font-family:var(--font-en);font-size:4.2vw;font-weight:500;letter-spacing:.16em;line-height:1.4;text-align:right;color:#222;pointer-events:none}
+.fv-jp{position:absolute;z-index:5;right:17%;top:60%;background:#fff;font-size:1.45vw;font-weight:500;letter-spacing:.32em;padding:.45em .6em .45em 1em;pointer-events:none;white-space:nowrap}
+/* FV-MOTION:END */
+
+/* ---------- コンセプト ---------- */
+.concept{position:relative;padding-top:96px}
+.concept-title{font-size:29px;font-weight:700;letter-spacing:.12em;line-height:1.6}
+.concept-body{margin-top:46px;font-size:15.5px;line-height:2.15;letter-spacing:.04em}
+.concept-mark{position:absolute;right:-60px;top:82px;color:#cfcfcf}
+.concept-mark-en{font-family:var(--font-en);font-size:24px;font-weight:500;letter-spacing:.06em;line-height:1.7}
+.concept-mark .mark-50th{margin-top:14px}
+
+/* ---------- 写真帯 ---------- */
+.photo-band{margin-top:66px;padding-left:max(24px,calc(50% - 540px));--mq-dur:80s}
+.photo-band .mq-set{gap:23px;padding-right:23px}
+.photo-band img{flex-shrink:0;width:400px;height:247px;object-fit:cover;border-radius:36px}
+
+/* ---------- 事業カード ---------- */
+.services{padding:92px 0 104px;background:#fff}
+.services-grid{display:grid;grid-template-columns:1fr 1fr;gap:46px 39px}
+.service-label{font-size:16px;font-weight:700;letter-spacing:.08em;display:flex;align-items:center;gap:9px;margin-bottom:18px}
+.service-label::before{content:"";width:7px;height:7px;border-radius:50%;background:#111}
+.service-card{position:relative;display:block;color:#fff;border-radius:48px;padding:38px 40px 36px;min-height:224px;transition:transform .25s,box-shadow .25s}
+.service-card:hover{transform:translateY(-3px);box-shadow:0 14px 28px rgba(0,0,0,.14)}
+.card-blue{background:var(--blue)}
+.card-brown{background:var(--brown)}
+.card-orange{background:var(--orange)}
+.card-green{background:var(--green)}
+.card-head{display:flex;align-items:center;gap:22px}
+.card-icon{width:70px;height:70px;flex-shrink:0}
+.card-catch{white-space:nowrap;font-size:18.5px;font-weight:700;line-height:1.65;letter-spacing:.02em}
+.card-body{white-space:nowrap;margin-top:28px;font-size:13.5px;line-height:1.95;letter-spacing:.04em}
+.card-arrow{position:absolute;right:34px;bottom:30px;width:44px;height:44px;border-radius:50%;background:#fff;display:flex;align-items:center;justify-content:center;font-size:26px;line-height:1;padding-bottom:3px;transition:transform .25s}
+.service-card:hover .card-arrow{transform:translateX(3px)}
+.card-blue .card-arrow{color:var(--blue)}
+.card-brown .card-arrow{color:var(--brown)}
+.card-orange .card-arrow{color:var(--orange)}
+.card-green .card-arrow{color:var(--green)}
+.tenant-pill-wrap{text-align:right;margin-top:14px}
+.tenant-pill{display:inline-flex;align-items:center;gap:12px;background:var(--slate);color:#fff;font-size:13px;font-weight:700;letter-spacing:.06em;padding:11px 24px;border-radius:999px;transition:opacity .2s}
+.tenant-pill:hover{opacity:.85}
+.tenant-dot{width:7px;height:7px;border-radius:50%;background:#fff}
+.tenant-arr{font-size:17px;line-height:1}
+
+/* ---------- おしらせ ---------- */
+.news{background:var(--slate);padding:84px 0 96px}
+.news-head{display:flex;align-items:flex-end;justify-content:space-between}
+.news-en{color:#fff}
+.news-title{color:#fff;font-size:27px;font-weight:700;letter-spacing:.14em;display:flex;align-items:center;gap:13px;margin-top:10px;line-height:1.4}
+.news-mark{width:23px;height:23px}
+.news-list-link{color:#fff;font-size:15px;font-weight:700;letter-spacing:.08em;display:flex;align-items:center;gap:16px;padding-bottom:6px;transition:opacity .2s}
+.news-list-link:hover{opacity:.7}
+.news-list-link span{font-size:20px;line-height:1}
+.news-box{background:#fff;border-radius:8px;margin-top:38px;padding:6px 44px}
+.acc-item{border-bottom:1px solid #d9d9d9}
+.acc-item:last-child{border-bottom:none}
+.acc-head{width:100%;display:flex;align-items:center;gap:20px;padding:27px 0;text-align:left}
+.acc-date{font-family:var(--font-en);font-size:15px;color:#bdbdbd;letter-spacing:.06em;width:132px;flex-shrink:0}
+.acc-title{font-size:16px;font-weight:700;letter-spacing:.05em;flex:1;line-height:1.7}
+.acc-chevron{width:46px;height:46px;flex-shrink:0;border:1px solid var(--slate);border-radius:50%;display:flex;align-items:center;justify-content:center;color:var(--slate);transition:transform .35s}
+.acc-chevron svg{width:18px;height:11px;display:block}
+.acc-item.open .acc-chevron{transform:rotate(180deg)}
+.acc-body{overflow:hidden;max-height:0;transition:max-height .45s cubic-bezier(.22,.8,.3,1)}
+.acc-body p{padding:2px 24px 32px 152px;font-size:14.5px;line-height:2.05;letter-spacing:.03em}
+.news-link{text-decoration:underline;text-underline-offset:3px}
+
+/* ---------- 50周年 ---------- */
+.anniv{position:relative;display:flex;align-items:center;padding:118px 0 128px;background:#fff;overflow:hidden}
+.anniv-photo{flex:0 0 40.4vw;max-width:560px;height:323px;object-fit:cover;border-radius:0 48px 48px 0}
+.anniv-text{margin-left:76px;padding-right:24px;position:relative;z-index:2}
+.anniv-title{font-size:25.5px;font-weight:700;letter-spacing:.07em;line-height:1.6}
+.anniv-body{margin-top:42px;font-size:15.5px;line-height:2.1;letter-spacing:.04em}
+.anniv-btn{background:var(--slate);margin-top:50px;padding:16px 46px;font-size:17px;letter-spacing:.22em}
+.anniv-mark{position:absolute;right:9%;bottom:52px;width:205px;height:93px;color:#e6e6e6;z-index:1}
+.anniv-mark .mark-th{opacity:.5}
+
+/* ---------- SP ---------- */
+@media (max-width:860px){
+  .sp-only{display:block}
+  span.sp-only{display:inline}
+  .pc-only,.pc-only-inline{display:none}
+  .top-gray{padding-bottom:56px}
+
+  /* FV-MOTION:START */
+  .fv-viewport{height:91vw;max-height:none}
+  .fv-set{width:242vw}
+  .fv-track{animation-duration:100s}
+  .fv-main{top:9.8%;width:81.6vw;height:51.3%;border-radius:56px 6px 6px 6px}
+  .fv-building{top:70.3%;width:81.4vw;height:29.7%;border-radius:6px 6px 6px 56px}
+  .fv-sky{left:90vw;top:9.8%;width:144vw;height:90.2%;border-radius:6px 48px 48px 6px}
+  .fv-en{right:3.5%;top:42%;font-size:6.9vw;letter-spacing:.14em}
+  .fv-jp{right:0;top:61.5%;font-size:3.6vw;padding:.4em .5em .4em 1.1em}
+  /* FV-MOTION:END */
+
+  .concept{padding-top:52px;text-align:center}
+  .concept-mark{position:static}
+  .concept-mark-en{display:inline-block;text-align:left;font-size:14px;letter-spacing:.14em;line-height:1.65}
+  .concept-mark .mark-50th{width:175px;height:79px;margin:10px auto 0}
+  .concept-title{margin-top:44px;font-size:22px;letter-spacing:.1em;line-height:1.75}
+  .concept-body{margin-top:34px;font-size:13.5px;line-height:2.25;padding:0 12px}
+  .concept-body br{display:none}
+  .photo-band{margin-top:48px;padding-left:20px}
+  .photo-band .mq-set{gap:16px;padding-right:16px}
+  .photo-band img{width:68vw;height:41.6vw;border-radius:28px}
+
+  .services{padding:64px 0 76px}
+  .services-grid{grid-template-columns:1fr;gap:42px}
+  .service-label{font-size:15.5px;margin-bottom:14px}
+  .service-card{border-radius:40px;padding:30px 24px 28px;min-height:0}
+  .card-head{gap:16px}
+  .card-icon{width:54px;height:54px}
+  .card-catch{font-size:16px}
+  .card-body{margin-top:24px;font-size:12.5px}
+  .card-arrow{right:26px;bottom:24px;width:40px;height:40px}
+
+  .news{padding:62px 0 72px}
+  .news-title{font-size:22px}
+  .news-list-link{font-size:14px;gap:12px}
+  .news-box{margin-top:30px;padding:4px 20px}
+  .acc-head{padding:22px 0;gap:14px;align-items:flex-start}
+  .acc-date{width:auto;display:block}
+  .acc-title{display:block;margin-top:5px;font-size:14.5px}
+  .acc-head .acc-date{position:absolute}
+  .acc-head{position:relative;padding-top:44px}
+  .acc-head .acc-date{top:22px;left:0}
+  .acc-chevron{width:40px;height:40px;margin-top:-14px}
+  .acc-body p{padding:0 0 26px;font-size:13px;line-height:2}
+
+  .anniv{flex-direction:column;align-items:stretch;padding:64px 0 76px}
+  .anniv-photo{flex:none;width:93.5%;height:auto;aspect-ratio:411/272;border-radius:0 36px 36px 0}
+  .anniv-text{margin:38px 20px 0;padding-right:0}
+  .anniv-title{font-size:17.5px;letter-spacing:.03em}
+  .anniv-body{margin-top:22px;font-size:14px;line-height:2.05}
+  .anniv-btn{display:flex;justify-content:center;margin:38px auto 0;width:fit-content;padding:14px 52px;font-size:16px}
+  .anniv-mark{position:relative;bottom:auto;width:175px;height:79px;margin:48px auto 0;color:#f0f0f0}
+}
