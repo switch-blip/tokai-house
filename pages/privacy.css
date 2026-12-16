@@ -1,0 +1,56 @@
+/* 個人情報保護方針 */
+.page-hero{background:var(--peri)}
+.page-hero .hero-block{width:20.5%;background:#f2f2f2;border-bottom-right-radius:210px}
+.page-hero .hero-en{color:#2b2b2b}
+.page-hero .hero-en::after{background:#2b2b2b}
+.page-hero .hero-photo{margin-bottom:132px;object-position:center 55%}
+.page-hero .hero-peek{object-position:center 55%}
+.privacy-sec{background:var(--peri);padding:6px 0 104px}
+.privacy-intro{text-align:center;padding:0 24px}
+.privacy-intro h2{font-size:25px;font-weight:700;letter-spacing:.3em;text-indent:.3em;line-height:1.5}
+.privacy-intro p{margin-top:30px;font-size:14.5px;font-weight:500;line-height:2.15}
+.privacy-panel{width:1080px;max-width:calc(100% - 48px);margin:64px auto 0;background:#f4f4f4;border-radius:38px;overflow:hidden}
+.privacy-body{padding:76px 88px 30px}
+.clause{margin-bottom:52px}
+.clause h3,.privacy-contact h3{font-size:19px;font-weight:700;letter-spacing:.12em;line-height:1.6;padding-bottom:14px;border-bottom:1px solid #b9b9b9;margin-bottom:20px}
+.clause p{font-size:13.5px;line-height:2.05}
+.dot-list{margin:18px 0 0 34px}
+.dot-list li{font-size:13.5px;line-height:2.05;position:relative}
+.dot-list li::before{content:"・";position:absolute;left:-20px}
+.privacy-contact{background:#fff;border-top:1px solid #b9b9b9;padding:52px 88px 60px}
+.pc-contact-grid{display:grid;grid-template-columns:auto auto auto;justify-content:start;column-gap:34px;row-gap:6px;align-items:baseline}
+.pc-company{font-size:14px;font-weight:700;letter-spacing:.04em}
+.pc-tel{font-family:var(--font-en);font-size:27px;letter-spacing:.06em;line-height:1.2;white-space:nowrap}
+.pc-hours{font-size:13.5px;font-weight:500;white-space:nowrap}
+.pc-address,.pc-fax{font-size:12.5px;color:#9a9a9a;letter-spacing:.04em}
+@media (max-width:860px){
+  .page-hero .hero-block{width:47%;border-bottom-right-radius:min(150px,38vw)}
+  .page-hero .hero-photo{width:51%;margin-bottom:52px}
+  .page-hero .hero-peek{width:23%}
+  .page-hero .hero-title{right:19.5%}
+  .privacy-sec{padding-bottom:76px}
+  .privacy-intro{text-align:left;padding:0 24px}
+  .privacy-intro h2{text-align:center;font-size:22px}
+  .privacy-intro p{font-size:14px;line-height:2.1}
+  .privacy-intro .pc-br{display:none}
+  .privacy-panel{max-width:calc(100% - 32px);margin-top:48px;border-radius:30px}
+  .privacy-body{padding:44px 26px 6px}
+  .clause{margin-bottom:42px}
+  .clause h3,.privacy-contact h3{font-size:16px;letter-spacing:.02em}
+  .clause p,.dot-list li{font-size:13.5px}
+  .dot-list{margin-left:26px}
+  .pc-period{display:none}
+  .privacy-contact{padding:40px 26px 46px}
+  .pc-contact-grid{display:flex;flex-wrap:wrap;justify-content:center;text-align:center}
+  .pc-company{order:1;flex-basis:100%}
+  .pc-address{order:2;flex-basis:100%}
+  .pc-tel{order:3;flex-basis:100%}
+  .pc-fax{order:4}
+  .pc-hours{order:5}
+  .pc-company{font-size:14.5px}
+  .pc-address{margin-top:10px}
+  .pc-tel{margin-top:16px;font-size:28px}
+  .pc-fax,.pc-hours{margin-top:12px}
+  .pc-hours{margin-left:14px;color:var(--ink);font-size:12.5px}
+  .pc-fax{white-space:nowrap}
+}
